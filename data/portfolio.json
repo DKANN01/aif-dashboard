@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-03T21:06:31+00:00",
+  "generated_at": "2026-12-04T10:45:42+00:00",
   "positions_as_of": "2026-08-31",
   "positions_source": "Fidelity Investment Report, statement period August 1-31, 2026 (file: AIF - August 2026.pdf, Holdings section, pages 3-4). Share counts are the 'Quantity Aug 31, 2026' column.",
   "account": "THE UVA MCINTIRE SCHOOL OF COMMERCE FOUNDATION",
   "price_source": "Nasdaq public quote API (api.nasdaq.com)",
   "totals": {
-    "total_value": 63761.7,
-    "equity_value": 51119.27,
+    "total_value": 63298.65,
+    "equity_value": 50656.22,
     "cash_value": 12642.43,
-    "cash_weight": 0.19827623792966625,
-    "equity_weight": 0.8017237620703337,
+    "cash_weight": 0.19972669243340893,
+    "equity_weight": 0.8002733075665911,
     "position_count": 10,
-    "equity_return_1m": 0.14804826672477803,
-    "equity_return_3m": 0.136501541836687,
-    "equity_return_ytd": 0.28415634094819175
+    "equity_return_1m": 0.09940622885607105,
+    "equity_return_3m": 0.13823223744217233,
+    "equity_return_ytd": 0.26986527284332856
   },
   "cash": {
     "ticker": "SPAXX",
     "name": "Fidelity Government Money Market",
     "market_value": 12642.43,
-    "weight": 0.19827623792966625
+    "weight": 0.19972669243340893
   },
   "holdings": [
     {
       "ticker": "NET",
       "name": "Cloudflare, Inc.",
       "shares": 26.71,
-      "price": 375.0,
-      "market_value": 10016.25,
-      "day_change_pct": 0.0036,
-      "return_1m": 0.3705138513266575,
-      "return_3m": 0.31805560437242986,
-      "return_ytd": 0.9021049961957899,
+      "price": 363.0,
+      "market_value": 9695.73,
+      "day_change_pct": -0.0285,
+      "return_1m": 0.36169255007877577,
+      "return_3m": 0.30144844399827897,
+      "return_ytd": 0.8412376363175247,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -43,54 +43,54 @@
         "forward": 7473.2,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 133916850003.0,
+      "market_cap": 130096388565.0,
       "sector": "Technology",
       "sector_source": "Nasdaq",
       "industry": "Computer Software: Prepackaged Software",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.15708881664071064
+      "trade_time": "Dec 4, 2026 5:44 AM ET",
+      "weight": 0.15317435679907865
     },
     {
       "ticker": "CPNG",
       "name": "Coupang, Inc.",
       "shares": 491.44,
-      "price": 16.68,
-      "market_value": 8197.22,
-      "day_change_pct": -0.0018,
-      "return_1m": 0.09520682862770835,
-      "return_3m": 0.07543520309477758,
-      "return_ytd": -0.29292072912250955,
+      "price": 16.5733,
+      "market_value": 8144.78,
+      "day_change_pct": -0.0064,
+      "return_1m": -0.02795894428152501,
+      "return_3m": 0.08393067364290396,
+      "return_ytd": -0.29744383213225944,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
-        "actual": 138.33,
+        "actual": 139.25,
         "actual_label": "2025 Actual",
-        "forward": -27.67,
+        "forward": -27.85,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 29949293531.0,
+      "market_cap": 29704286444.0,
       "sector": "Consumer Discretionary",
       "sector_source": "Nasdaq",
       "industry": "Catalog/Specialty Distribution",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.1285602485504621
+      "trade_time": "Dec 4, 2026 5:39 AM ET",
+      "weight": 0.1286722544635628
     },
     {
       "ticker": "SN",
       "name": "SharkNinja, Inc.",
       "shares": 24.66,
-      "price": 257.99,
-      "market_value": 6362.03,
-      "day_change_pct": 0.0007000000000000001,
-      "return_1m": 0.22508191272140188,
-      "return_3m": 0.4724616174875864,
-      "return_ytd": 1.3055406613047364,
+      "price": 258.92,
+      "market_value": 6384.97,
+      "day_change_pct": 0.0036,
+      "return_1m": 0.18093500570125443,
+      "return_3m": 0.49336717037720623,
+      "return_ytd": 1.3138516532618412,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -99,12 +99,12 @@
         "forward": 44.15,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 36329098630.0,
+      "market_cap": 36484805839.0,
       "sector": "Consumer Discretionary",
       "sector_source": "Nasdaq",
       "industry": "Consumer Electronics/Appliances",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.09977823677850496
+      "trade_time": "Dec 4, 2026 5:43 AM ET",
+      "weight": 0.10087055569115613
     },
     {
       "ticker": "FWONK",
@@ -112,13 +112,13 @@
       "shares": 54.2,
       "price": 109.79,
       "market_value": 5950.62,
-      "day_change_pct": -0.0008,
-      "return_1m": 0.14891167852658027,
-      "return_3m": 0.13255622034247994,
+      "day_change_pct": -0.0064,
+      "return_1m": 0.10977458809259066,
+      "return_3m": 0.14963350785340324,
       "return_ytd": 0.11450614150847627,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -131,78 +131,78 @@
       "sector": "Industrials",
       "sector_source": "Nasdaq",
       "industry": "Broadcasting",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.09332593077035274
+      "trade_time": "Dec 3, 2026 7:30 PM ET",
+      "weight": 0.09400863999469182
     },
     {
       "ticker": "GOOG",
       "name": "Alphabet Inc. Cl C",
       "shares": 17.803,
-      "price": 287.5,
-      "market_value": 5118.36,
-      "day_change_pct": -0.0013,
-      "return_1m": 0.03316922413483314,
-      "return_3m": -0.1521174943966025,
-      "return_ytd": -0.0838113448056087,
+      "price": 281.0,
+      "market_value": 5002.64,
+      "day_change_pct": -0.023399999999999997,
+      "return_1m": -0.0219282979463975,
+      "return_3m": -0.161969520742,
+      "return_ytd": -0.10452517527087324,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
-        "actual": 26.69,
+        "actual": 26.63,
         "actual_label": "2025 Actual",
-        "forward": 14.61,
+        "forward": 14.58,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 3538950840000.0,
+      "market_cap": 3458916900000.0,
       "sector": "Technology",
       "sector_source": "Nasdaq",
       "industry": "Computer Software: Programming, Data Processing",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.08027326749443632
+      "trade_time": "Dec 4, 2026 5:44 AM ET",
+      "weight": 0.07903233323301524
     },
     {
       "ticker": "FERG",
       "name": "Ferguson Enterprises Inc.",
       "shares": 17.74,
-      "price": 260.63,
-      "market_value": 4623.58,
-      "day_change_pct": -0.0,
-      "return_1m": 0.07702797636265957,
-      "return_3m": 0.16754020516955603,
-      "return_ytd": 0.17068678974082552,
+      "price": 263.0,
+      "market_value": 4665.62,
+      "day_change_pct": 0.012199999999999999,
+      "return_1m": 0.058222347402728136,
+      "return_3m": 0.15143820323103196,
+      "return_ytd": 0.18133225531150332,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
         "actual": 24.64,
         "actual_label": "2025 Actual",
-        "forward": 22.64,
+        "forward": 22.66,
         "forward_label": "2026 Estimates"
       },
       "market_cap": 50472571625.0,
       "sector": "Industrials",
       "sector_source": "override",
       "industry": "Miscellaneous",
-      "trade_time": "Dec 3, 2026 4:06 PM ET",
-      "weight": 0.07251343674964751
+      "trade_time": "Dec 3, 2026 7:36 PM ET",
+      "weight": 0.07370804906581735
     },
     {
       "ticker": "APO",
       "name": "Apollo Global Management, Inc.",
       "shares": 34.868,
-      "price": 124.28,
-      "market_value": 4333.4,
-      "day_change_pct": 0.0002,
-      "return_1m": 0.0944958168207839,
-      "return_3m": -0.07591642501301221,
-      "return_ytd": -0.14147554573086485,
+      "price": 123.8,
+      "market_value": 4316.66,
+      "day_change_pct": -0.0039000000000000003,
+      "return_1m": 0.008471814923427745,
+      "return_3m": -0.07383855764195402,
+      "return_ytd": -0.144791378833932,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -211,26 +211,26 @@
         "forward": 15.83,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 73361248562.0,
+      "market_cap": 73095553899.0,
       "sector": "Finance",
       "sector_source": "Nasdaq",
       "industry": "Investment Managers",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.06796242885619423
+      "trade_time": "Dec 4, 2026 5:35 AM ET",
+      "weight": 0.06819513528329593
     },
     {
       "ticker": "WM",
       "name": "Waste Management, Inc.",
       "shares": 12.758,
-      "price": 242.12,
-      "market_value": 3088.97,
-      "day_change_pct": 0.0002,
-      "return_1m": 0.03174670814335023,
-      "return_3m": 0.09200793793974382,
-      "return_ytd": 0.1019980883892404,
+      "price": 243.0,
+      "market_value": 3100.19,
+      "day_change_pct": 0.0076,
+      "return_1m": 0.018910646148685428,
+      "return_3m": 0.10963970957577973,
+      "return_ytd": 0.10600336807610033,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -239,26 +239,26 @@
         "forward": 30.07,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 96259460465.0,
+      "market_cap": 96625284588.0,
       "sector": "Utilities",
       "sector_source": "Nasdaq",
       "industry": "Environmental Services",
-      "trade_time": "Dec 3, 2026 4:06 PM ET",
-      "weight": 0.04844554019105513
+      "trade_time": "Dec 4, 2026 5:41 AM ET",
+      "weight": 0.04897718987687731
     },
     {
       "ticker": "FLUT",
       "name": "Flutter Entertainment plc",
       "shares": 30.24,
-      "price": 71.06,
-      "market_value": 2148.85,
-      "day_change_pct": 0.0008,
-      "return_1m": -0.15142106520181509,
-      "return_3m": -0.30564784053156147,
-      "return_ytd": -0.6695498511904762,
+      "price": 70.2,
+      "market_value": 2122.85,
+      "day_change_pct": -0.0121,
+      "return_1m": -0.14170436483677717,
+      "return_3m": -0.29877135151333534,
+      "return_ytd": -0.6735491071428571,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -267,26 +267,26 @@
         "forward": 23.91,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 12344858395.0,
+      "market_cap": 12205761399.0,
       "sector": "Technology",
       "sector_source": "Nasdaq",
       "industry": "Computer Software: Programming, Data Processing",
-      "trade_time": "Dec 3, 2026 4:06 PM ET",
-      "weight": 0.03370126580690289
+      "trade_time": "Dec 4, 2026 4:09 AM ET",
+      "weight": 0.03353705015825772
     },
     {
       "ticker": "EMBJ",
       "name": "Embraer SA ADR",
       "shares": 65.239,
-      "price": 19.62,
-      "market_value": 1279.99,
-      "day_change_pct": 0.0003,
-      "return_1m": 0.03933253873659126,
-      "return_3m": 0.06615948919983694,
-      "return_ytd": 0.21920149137797118,
+      "price": 19.5,
+      "market_value": 1272.16,
+      "day_change_pct": -0.0060999999999999995,
+      "return_1m": -0.0066225165562913135,
+      "return_3m": 0.05676737569435031,
+      "return_ytd": 0.21174460152244823,
       "basis_dates": {
-        "1m": "2026-11-03",
-        "3m": "2026-09-03",
+        "1m": "2026-11-04",
+        "3m": "2026-09-04",
         "ytd": "2025-12-31"
       },
       "pe": {
@@ -295,12 +295,12 @@
         "forward": 29.72,
         "forward_label": "2026 Estimates"
       },
-      "market_cap": 10632803989.0,
+      "market_cap": 10570465347.0,
       "sector": "Industrials",
       "sector_source": "Nasdaq",
       "industry": "Aerospace",
-      "trade_time": "Dec 3, 2026 4:05 PM ET",
-      "weight": 0.020074590232067212
+      "trade_time": "Dec 4, 2026 4:00 AM ET",
+      "weight": 0.02009774300083809
     }
   ]
 }
